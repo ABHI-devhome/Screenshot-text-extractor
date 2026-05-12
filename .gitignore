@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Database
+sessions.db
+
+# Frontend Node modules and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+
+# Google Cloud Credentials
+*.json
+*key.json
+*service_account*.json
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
